@@ -1,0 +1,137 @@
+*{
+
+
+margin: 0px;
+padding: 0px;
+
+
+}
+
+body{
+
+
+background-color: #232323;
+
+
+}
+
+.continer{
+
+
+height: 500px;
+width: 400px;
+border: 2px solid white;
+position: absolute;
+transform: translate(-50%,-50%);
+left: 50%;
+top: 50%;
+}
+
+.lamp{
+
+
+    height: 0px;
+    width: 220px;
+    border-bottom: 150px solid #35e6c5;
+    border-right: 50px solid transparent;
+    border-left: 50px solid transparent;
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    margin: auto;
+    top: 100px;
+    
+}
+
+.lamp:before{
+
+content: '';
+position: absolute;
+height: 102px;
+width: 10px;
+background-color:white;
+
+left: 0px;
+    right: 0px;
+    margin: auto;
+    top: 150px;
+    
+
+}
+
+
+.lamp:after{
+
+content: '';
+position: absolute;
+height: 60px;
+width: 150px;
+background-color: #35e6c5;
+
+left: 0px;
+    right: 0px;
+    margin: auto;
+    top: 250px;
+   border-radius: 50px 50px 0px 0px;
+
+}
+
+input{
+
+
+    appearance: none;
+    position: absolute;
+    height: 25px;
+    width: 5px;
+    background-color: white;
+
+    left:250px ;
+    top: 150px;
+    outline: none;
+    cursor: pointer;
+    transition: .5s;
+
+}
+
+input:after{
+
+
+
+    position:absolute;
+    content: '';
+    height: 15px;
+    width: 15px;
+    background-color: aliceblue;
+    border-radius: 50%;
+    bottom: -5px;
+    right: -5px;
+   
+}
+
+input:checked{
+
+
+    height: 40px;
+}
+
+input::before{
+
+position:absolute;
+    content: '';
+    height: 160px;
+    width: 320px;
+   
+left: -300px;
+
+clip-path: polygon(10% 0,90% 0,100% 100%,0% 100%);
+
+z-index: -5;
+
+}
+
+input:checked::before{
+
+background: linear-gradient(#cae4dfc3,#1dbda215);
+
+
+}
